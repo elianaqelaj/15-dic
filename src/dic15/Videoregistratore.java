@@ -41,8 +41,8 @@ public void setCanale(int canale) {
 	}// fine metodo setCanale()
 	
 public void setAnno(int anno) {
-	if(anno < 1970 ||anno > 2026) { // registra fino all'anno corrente
-		System.out.println("Errore! Dato inserito non valido");
+	if(anno < 2026 ||anno > 2036) { // registra fino all'anno corrente
+		System.out.println("Errore! Anno di registrazione inserito non valido (inserire tra 2026 e 2036).");
 	}else {
 		this.anno= anno;
 	}
